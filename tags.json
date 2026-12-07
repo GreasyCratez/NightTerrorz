@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "night-terrorz",
+  "kind": "effect",
+  "style": "delay",
+  "family": "Delay",
+  "tags": ["delay", "multi-tap", "tempo-sync", "allpass", "dark", "circuit-bent", "pedal-style"],
+  "clap": ["audio-effect", "delay", "stereo"],
+  "vst3": "Fx|Delay"
+}
