@@ -19,12 +19,13 @@
 //   ENGAGE     the footswitch: off = true bypass, 5 ms ramp (appended last in 0.2.0)
 //   BENT       eight appended parameters, inert while Bend is down (BENT tab), plus PATCH (Norm / Ping / Swarm)
 //
-// Threads: no host calls, no threads, and the plugin never writes its own parameters. prepare() and reset() only
+// Threads: no host calls (except after a preset pick, gc_preset_report.h), no threads, and the plugin never writes its own parameters. prepare() and reset() only
 // raise flags; the engine is prepared on the audio thread.
 //
 // MIDI: the MPC gives effects no MIDI, so there is none.
 
 #include "mpc_plugin.h"
+#include "gc_preset_report.h"   // the MPC's knobs follow a preset pick
 #include "nt_engine.h"
 #include "nt_params.h"
 
@@ -169,7 +170,7 @@ private:
         i.name = "Night Terrorz";
         i.vendor = "GreasyCratez";
         i.uniqueId = MPC_FOURCC('N', 't', 'T', 'z');   // == "uid" in plugin.json
-        i.version = 200;
+        i.version = 3010;
         i.isInstrument = false;
         i.numInputs = 2;
         i.numOutputs = 2;
@@ -232,4 +233,4 @@ private:
     std::atomic<float> shownMs_{ 500.0f };
 };
 
-MPC_PLUGIN_ENTRY(NightTerrorz)
+GC_PLUGIN_ENTRY(NightTerrorz)
