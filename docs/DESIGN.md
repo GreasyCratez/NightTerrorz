@@ -11,3 +11,6 @@
   "Bent" program decays instead of running away; at full travel it saturates but stays bounded.
 - Tempo: `ctx.transport.tempoValid` with a 20..400 bpm sanity range; divisions 1/16 to dotted 1/2, folded into 40 ms..2 s.
 - Knob FX mapping (permanent once released): Time, Feedback, Mix / shift Drift, Nebula, Dark.
+- Skin 0.4.0 (2026-12-14): PEDAL page is a Blender-baked 3D stompbox (indigo enamel, gold print, dream-eater window) plus a
+  control deck with the Q-Link columns; same route as Weepz 0.4.0. Skin only: `Q-Links.json` byte-identical to 0.3.1, no DSP change.
+  TAPS and SYNC exist on the deck only (the pedal has no room for four keys); the picture window motif is `fs_art` scene "baku".
