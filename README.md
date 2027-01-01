@@ -51,7 +51,7 @@ The plate (`tools/chassis/pedal.png`, `anchors.json`, `tog_pattern_*.png`) is ba
 Pillow and numpy. The BENT page is unchanged and still drawn by `tools/fs_bent.py` (with `tools/fs_lab.py` and `tools/fs_art.py`,
 the kit shared by the seven Freakshow tributes: keep the copies identical); older skin scripts are in `tools/legacy/`.
 Fonts: Barlow Condensed, Barlow Semi Condensed, Archivo Black, Bangers and Silkscreen (SIL OFL 1.1, `tools/fonts/`).
-Not yet seen on an MPC screen.
+Tested on the MPC Key 61.
 
 ## BENT page (0.3.0, the mod bay)
 
@@ -166,6 +166,7 @@ MIT, Copyright (c) 2026 GreasyCratez ([LICENSE](LICENSE)).
 
 ## Changes
 
+* **0.4.1** (2026-12-31): the PEDAL page lies on a butcher-block desk, with wood showing round the pedal and the deck. The four TAPS keys now have their list of choices, which they need to respond to touch. Skin only: the sound, the parameters, the Q-Links and the BENT page are unchanged.
 * **0.4.0** (2026-12-14): the PEDAL page is redrawn as a 3D pedal (midnight-indigo enamel box, seven tall knobs, a 3-way Pattern toggle, the dream-eater picture window, a lamp and the Engage footswitch) with a control deck beside it. Skin only: the sound, the parameters, the Q-Links and the BENT page are unchanged.
 * **0.3.1** (2026-12-12): picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.
 * **0.3.0** (2026-12-06): first public release. The BENT page is redrawn as the mod bay, and a new Patch parameter
